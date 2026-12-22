@@ -20,7 +20,8 @@ Right now I'm looking for backend, full-stack or junior AI/ML roles, on-site in 
 ### Word Connect and Rakit Kata (Kompas.com)
 Two word puzzle games I built from scratch for Kompas Play. Vanilla JavaScript on the front, CodeIgniter 3 and MySQL behind a REST API, with server-side answer checking, leaderboards and guest/member access.
 
-[Play Word Connect](https://play.kompas.com/games/wordconnect) · [Play Rakit Kata](https://play.kompas.com/games/rakitkata) · [Code](https://github.com/amadeussandro/wordconnect) · [Code](https://github.com/amadeussandro/rakitkata)
+Word Connect: [play](https://play.kompas.com/games/wordconnect) · [code](https://github.com/amadeussandro/wordconnect)  
+Rakit Kata: [play](https://play.kompas.com/games/rakitkata) · [code](https://github.com/amadeussandro/rakitkata)
 
 ### Crozword CMS and Berita Kuis (Kompas.com)
 For Crozword I worked on the CMS: an AI-assisted clue generator, automatic numbering and validation, PNG board extraction and the publishing flow. For Berita Kuis I built the quiz gameplay, timer and scoring, progress that survives a refresh, answer review, monthly leaderboards and result sharing. Both are live in the Kompas.com app.
